@@ -1,0 +1,1 @@
+Truck|789|nighat|9100.000000Car|345|hafsa mukarram|5500.000000Bike|567|Amna|3150.000000Truck|789|nighat|9100.000000
